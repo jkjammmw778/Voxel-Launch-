@@ -1,0 +1,6 @@
+{
+  "name": "VoxelLaunch",
+  "description": "Minecraft Java Edition launcher and instance manager with live Mojang version manifests, Modrinth mod browser, server status ping, and JVM launch diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

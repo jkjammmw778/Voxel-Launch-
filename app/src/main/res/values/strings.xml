@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">VoxelLaunch</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_instances">Instances</string>
+    <string name="nav_mods">Mods</string>
+    <string name="nav_servers">Servers</string>
+    <string name="action_launch">Launch</string>
+    <string name="action_launching">Preparing…</string>
+    <string name="action_open_console">Console</string>
+    <string name="action_new_instance">New Instance</string>
+    <string name="action_install">Install</string>
+    <string name="action_installed">Staged</string>
+    <string name="action_ping_all">Ping All</string>
+    <string name="action_add_server">Add Server</string>
+    <string name="action_accounts">Accounts</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_verify_files">Verify Manifest</string>
+    <string name="action_copy_command">Copy Command</string>
+    <string name="label_active_instance">Active Instance</string>
+    <string name="label_account_offline">Offline Profile</string>
+    <string name="label_ram_allocation">Allocated RAM</string>
+    <string name="label_jvm_arguments">JVM Arguments</string>
+    <string name="label_renderer">Graphics Renderer</string>
+    <string name="label_resolution">Window Resolution</string>
+    <string name="label_java_runtime">Java Runtime</string>
+    <string name="empty_mods_title">No Staged Mods Yet</string>
+    <string name="empty_mods_subtitle">Browse Modrinth to stage mods, shaders, or resource packs for this instance.</string>
+    <string name="preflight_notice">Android executes pre-flight verification, Mojang manifest resolution, mod staging, and JVM command generation. Full desktop LWJGL bytecode execution requires an external native ARM64 JRE bridge.</string>
+</resources>
